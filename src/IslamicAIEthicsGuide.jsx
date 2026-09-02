@@ -175,8 +175,8 @@ function useGoogleFonts() {
 function SectionLabel({ children }) {
   return (
     <div className="flex items-center gap-3 mb-3">
-      <span className="h-px w-8 bg-[#2150F4]" />
-      <span className="text-xs tracking-[0.2em] uppercase text-[#2150F4] font-semibold">
+      <span className="h-px w-8 bg-[#0251FE]" />
+      <span className="text-xs tracking-[0.2em] uppercase text-[#0251FE] font-semibold">
         {children}
       </span>
     </div>
@@ -201,9 +201,8 @@ function PillarDrawer({ pillar, onClose }) {
           >
             <X size={20} />
           </button>
-
           <div className="flex items-center gap-3 mb-3">
-            <div className="rounded-xl bg-[#2150F4]/20 p-2.5 ring-1 ring-[#2150F4]/40">
+            <div className="rounded-xl bg-[#0251FE]/20 p-2.5 ring-1 ring-[#0251FE]/40">
               <Icon size={22} className="text-blue-400" />
             </div>
             <span
@@ -213,7 +212,6 @@ function PillarDrawer({ pillar, onClose }) {
               {pillar.arabic}
             </span>
           </div>
-
           <h3
             className="text-2xl text-white leading-snug"
             style={{ fontFamily: "Fraunces, serif" }}
@@ -234,7 +232,7 @@ function PillarDrawer({ pillar, onClose }) {
           <div className="rounded-xl bg-white ring-1 ring-slate-200 p-5 relative">
             <Quote
               size={28}
-              className="text-[#2150F4]/20 absolute top-4 left-4"
+              className="text-[#0251FE]/20 absolute top-4 left-4"
             />
             <p
               className="text-slate-800 italic leading-relaxed text-[15px] pl-8 relative z-10"
@@ -242,7 +240,7 @@ function PillarDrawer({ pillar, onClose }) {
             >
               "{pillar.quote}"
             </p>
-            <p className="text-right text-sm text-[#F19D3A] font-semibold mt-3">
+            <p className="text-right text-sm text-[#FF9700] font-semibold mt-3">
               — {pillar.scholar}
             </p>
           </div>
@@ -254,7 +252,7 @@ function PillarDrawer({ pillar, onClose }) {
             </span>
           </div>
 
-          <a
+          
             href={PAPER_URL}
             target="_blank"
             rel="noreferrer"
@@ -301,35 +299,31 @@ export default function IslamicAIEthicsGuide() {
           className="absolute inset-0 opacity-[0.07]"
           style={{
             backgroundImage:
-              "radial-gradient(circle at 20% 20%, #2150F4 0, transparent 45%), radial-gradient(circle at 80% 0%, #2150F4 0, transparent 40%)",
+              "radial-gradient(circle at 20% 20%, #0251FE 0, transparent 45%), radial-gradient(circle at 80% 0%, #0251FE 0, transparent 40%)",
           }}
         />
-
         <div className="max-w-5xl mx-auto px-6 pt-16 pb-14 relative">
           <div className="flex items-center gap-2 mb-6">
-            <div className="rounded-full bg-[#2150F4]/15 p-2 ring-1 ring-[#2150F4]/40">
+            <div className="rounded-full bg-[#0251FE]/15 p-2 ring-1 ring-[#0251FE]/40">
               <Scale size={18} className="text-blue-400" />
             </div>
             <span className="text-blue-400 text-xs tracking-[0.25em] uppercase font-semibold">
               Yaqeen Institute for Islamic Research
             </span>
           </div>
-
           <h1
             className="text-4xl sm:text-5xl text-white leading-[1.1] max-w-2xl"
             style={{ fontFamily: "Fraunces, serif" }}
           >
             Interactive Guide: Islamic Ethics &amp; AI
           </h1>
-
           <p className="text-slate-400 text-base sm:text-lg mt-4 max-w-xl leading-relaxed">
             An interactive exploration of Yaqeen Institute's research,{" "}
             <span className="text-slate-300">
               "Toward an Islamic Ethics and Fiqh of Artificial Intelligence."
             </span>
           </p>
-
-          <a
+          
             href={PAPER_URL}
             target="_blank"
             rel="noreferrer"
@@ -343,14 +337,12 @@ export default function IslamicAIEthicsGuide() {
       <main className="max-w-5xl mx-auto px-6">
         <section className="py-14">
           <SectionLabel>Foundational Pillars</SectionLabel>
-
           <h2
             className="text-2xl sm:text-3xl text-[#0F172A] mb-8"
             style={{ fontFamily: "Fraunces, serif" }}
           >
             Three principles of the muwazanat framework
           </h2>
-
           <div className="grid sm:grid-cols-3 gap-5">
             {PILLARS.map((p) => {
               const Icon = p.icon;
@@ -358,25 +350,21 @@ export default function IslamicAIEthicsGuide() {
                 <button
                   key={p.id}
                   onClick={() => setActivePillar(p)}
-                  className="text-left rounded-xl bg-white ring-1 ring-slate-200 p-6 hover:ring-[#2150F4]/50 hover:shadow-lg hover:shadow-blue-900/5 transition-all group relative overflow-hidden"
+                  className="text-left rounded-xl bg-white ring-1 ring-slate-200 p-6 hover:ring-[#0251FE]/50 hover:shadow-lg hover:shadow-blue-900/5 transition-all group relative overflow-hidden"
                 >
                   <div className="absolute top-0 right-0 w-24 h-24 bg-amber-50 rounded-full -mr-10 -mt-10 group-hover:scale-110 transition-transform" />
-
                   <div className="relative">
                     <div className="rounded-lg bg-[#0F172A] w-11 h-11 flex items-center justify-center mb-5">
                       <Icon size={20} className="text-blue-400" />
                     </div>
-
                     <h3
                       className="text-lg text-[#0F172A] mb-1.5 leading-snug"
                       style={{ fontFamily: "Fraunces, serif" }}
                     >
                       {p.title}
                     </h3>
-
                     <p className="text-sm text-slate-500 mb-4">{p.label}</p>
-
-                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#2150F4] group-hover:gap-2 transition-all">
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#0251FE] group-hover:gap-2 transition-all">
                       Explore concept <ChevronRight size={14} />
                     </span>
                   </div>
@@ -388,14 +376,12 @@ export default function IslamicAIEthicsGuide() {
 
         <section className="py-14 border-t border-slate-200">
           <SectionLabel>Apply the Framework</SectionLabel>
-
           <h2
             className="text-2xl sm:text-3xl text-[#0F172A] mb-2"
             style={{ fontFamily: "Fraunces, serif" }}
           >
             Interactive scenario checker
           </h2>
-
           <p className="text-slate-500 mb-8 max-w-xl">
             Select a real-world AI use case to see how fiqh al-muwazanat
             weighs its benefits against its harms.
@@ -405,7 +391,6 @@ export default function IslamicAIEthicsGuide() {
             {SCENARIOS.map((s) => {
               const active = s.id === activeScenario;
               const style = RISK_STYLES[s.risk];
-
               return (
                 <button
                   key={s.id}
@@ -420,14 +405,12 @@ export default function IslamicAIEthicsGuide() {
                   <span
                     className={`inline-block w-2 h-2 rounded-full mb-3 ${style.dot}`}
                   />
-
                   <p
                     className="text-sm font-medium leading-snug"
                     style={{ color: active ? "#FFFFFF" : "#0F172A" }}
                   >
                     {s.title}
                   </p>
-
                   <p
                     className="text-xs mt-1"
                     style={{ color: active ? "#94A3B8" : "#64748B" }}
@@ -446,30 +429,23 @@ export default function IslamicAIEthicsGuide() {
           >
             <div className="flex items-center gap-3 mb-4">
               <RiskIcon size={26} className={riskStyle.text} />
-
               <span
                 className={`text-sm sm:text-base font-bold tracking-wide ${riskStyle.text}`}
               >
                 {scenario.riskLabel}
               </span>
             </div>
-
             <p className="text-slate-700 leading-relaxed text-[15px] mb-6">
               {scenario.explanation}
             </p>
-
-            <a
+            
               href={PAPER_URL}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-lg transition-colors text-sm font-medium px-4 py-2.5"
               style={{ backgroundColor: "#0F172A", color: "#FFFFFF" }}
-              onMouseEnter={(e) =>
-                (e.currentTarget.style.backgroundColor = "#1e293b")
-              }
-              onMouseLeave={(e) =>
-                (e.currentTarget.style.backgroundColor = "#0F172A")
-              }
+              onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#1e293b")}
+              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#0F172A")}
             >
               Read in Paper (PDF) <ExternalLink size={14} />
             </a>
@@ -478,7 +454,6 @@ export default function IslamicAIEthicsGuide() {
 
         <section className="py-14 border-t border-slate-200">
           <SectionLabel>Test Your Understanding</SectionLabel>
-
           <div className="flex items-center justify-between flex-wrap gap-3 mb-8">
             <h2
               className="text-2xl sm:text-3xl text-[#0F172A]"
@@ -486,7 +461,6 @@ export default function IslamicAIEthicsGuide() {
             >
               Knowledge check
             </h2>
-
             {answeredCount === QUIZ.length && (
               <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 ring-1 ring-emerald-200 text-emerald-700 text-sm font-semibold px-4 py-2">
                 <Sparkles size={15} />
@@ -498,7 +472,6 @@ export default function IslamicAIEthicsGuide() {
           <div className="space-y-5">
             {QUIZ.map((q, qi) => {
               const answered = quizAnswers[q.id];
-
               return (
                 <div
                   key={q.id}
@@ -508,7 +481,6 @@ export default function IslamicAIEthicsGuide() {
                     <span className="flex-shrink-0 w-7 h-7 rounded-full bg-[#0F172A] text-white text-xs font-bold flex items-center justify-center mt-0.5">
                       {qi + 1}
                     </span>
-
                     <p className="text-[#0F172A] font-medium leading-snug pt-0.5">
                       {q.question}
                     </p>
@@ -518,22 +490,18 @@ export default function IslamicAIEthicsGuide() {
                     {q.options.map((opt, oi) => {
                       const isCorrect = oi === q.correct;
                       const isPicked = answered === oi;
-
                       let cls =
                         "w-full text-left text-sm rounded-lg px-4 py-3 ring-1 transition-all flex items-center justify-between gap-2 ";
-
                       if (answered === undefined) {
                         cls +=
-                          "ring-slate-200 hover:ring-[#2150F4]/50 hover:bg-blue-50/40 text-slate-700";
+                          "ring-slate-200 hover:ring-[#0251FE]/50 hover:bg-blue-50/40 text-slate-700";
                       } else if (isCorrect) {
-                        cls +=
-                          "ring-emerald-500 bg-emerald-50 text-emerald-800";
+                        cls += "ring-emerald-500 bg-emerald-50 text-emerald-800";
                       } else if (isPicked && !isCorrect) {
                         cls += "ring-rose-500 bg-rose-50 text-rose-800";
                       } else {
                         cls += "ring-slate-100 text-slate-400";
                       }
-
                       return (
                         <button
                           key={oi}
@@ -547,14 +515,12 @@ export default function IslamicAIEthicsGuide() {
                           className={cls}
                         >
                           <span>{opt}</span>
-
                           {answered !== undefined && isCorrect && (
                             <CheckCircle2
                               size={16}
                               className="text-emerald-600 flex-shrink-0"
                             />
                           )}
-
                           {answered !== undefined &&
                             isPicked &&
                             !isCorrect && (
@@ -575,7 +541,7 @@ export default function IslamicAIEthicsGuide() {
                     >
                       <HelpCircle
                         size={16}
-                        className="text-[#2150F4] flex-shrink-0 mt-0.5"
+                        className="text-[#0251FE] flex-shrink-0 mt-0.5"
                       />
                       <p>{q.explanation}</p>
                     </div>
@@ -593,10 +559,7 @@ export default function IslamicAIEthicsGuide() {
         </footer>
       </main>
 
-      <PillarDrawer
-        pillar={activePillar}
-        onClose={() => setActivePillar(null)}
-      />
+      <PillarDrawer pillar={activePillar} onClose={() => setActivePillar(null)} />
     </div>
   );
 }
